@@ -1,0 +1,20 @@
+.env
+credentials.json
+token.json
+downloads/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.zip
+.DS_Store
+
+# Local test artifacts / working dirs (not part of the deliverable)
+M[0-9]*_*/
+empty.txt
+
+# Personal recording prep — not for the public repo
+LOOM_SCRIPT.md
+
+# Local hook cache
+.impeccable/
